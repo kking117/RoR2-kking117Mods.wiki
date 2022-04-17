@@ -1,0 +1,185 @@
+**1.9.0**
+
+_I've made some big changes to how the mod handles the Squid Polyps, please bring any errors or compatibility issues to my attention._
+
+```
+Aegis:
+- Added changes for Aegis.
+
+War Horn:
+- Added changes for War Horn.
+
+Infusion:
+- Updated the flavour description to be less confusing.
+
+Squid Polyp:
+- Now takes advantage of IL instead of checking and modifying Squid Polyps that spawn in.
+- No longer creates a whole new SkillState to modify its primary skill.
+- Now changes the damageType on RoR2.Orbs.SquidOrb.Begin instead.
+```
+
+**1.8.0**
+
+```
+Old War Stealthkit:
+- Added changes for Old War Stealthkit.
+```
+
+**1.7.3**
+
+_This update is mainly an attempt to resolve Alpha Construct Ally spawning beyond the deployable limit. I also suddenly wanted to try my hand at adding item displays, so Alpha Constructs are now flagged as Mechanical, have fun!_
+
+```
+Bison Steak:
+- Added "Stack Buff Duration" configuration, controls how long the Regen buff lasts from additional stacks.
+- Also renamed a few of the other configurations, go check your config.
+
+Defense Nucleus:
+- Now has a brief cooldown for the on kill effect.
+- The summoned constructs will now replace the nearest construct within 6m before trying to replace the oldest.
+- Changed "Base Attack Speed" default value. (5 -> 10)
+
+Defense Nucleus Rework:
+- Changed "Base Attack Speed" default value. (5 -> 10)
+
+Alpha Construct Ally:
+- Added "Is Mechanical" configuration, makes it have the Mechanical flag, allowing it to get boosted by Spare Drone Parts and Captain's passive.
+- Added "Enable Modded Displays" configuration, enables extra item displays for Spare Drone Parts.
+```
+
+**1.7.2**
+
+_This update changes how the Infusion changes work. The item on its own is now weaker, but has better synergy with items that scale with level._
+
+```
+Infusion:
+- Directly increases level instead of using level stats.
+- Default config values have been changed to account for this.
+- Changed "Max Stacks" default value. (200 -> 100)
+- Changed "Kill Stack" default value. (2 -> 1)
+- Changed "Champion Stack" default value. (8 -> 5)
+- Changed "Elite Bonus" defaul value. (3 -> 2)
+```
+
+**1.7.1**
+
+```
+Defense Nucleus:
+- Improved logic for the death checks.
+
+Defense Nucleus Rework:
+- Added "Summon Count" configuration, controls how many constructs are summoned.
+```
+
+**1.7.0**
+
+```
+Defense Nucleus:
+- Increased the default health and fire rate config values.
+- Turrets and other minions now proc their owner's Defense Nucleus instead of their own.
+
+Defense Nucleus Rework:
+- Increased the default health and fire rate config values.
+
+Leeching Seed:
+- Added a choice between buffing or reworking this item.
+```
+
+**1.6.0**
+
+```
+Defense Nucleus:
+- Added a choice between buffing or reworking this item.
+```
+
+**1.5.2**
+
+```
+Squid Polyp:
+- Fixed them not applying Tar when configured.
+```
+
+**1.5.1** 
+
+```
+Infusion:
+- Fixed changes causing almost everything to break.
+```
+
+**1.5.0** 
+
+_This update hasn't been thoroughly tested just as an FYI._
+
+```
+Updated for SotV.
+
+Titanic Knurl Rework:
+- Default configuration for "Base Damage" changed. (500% -> 700%)
+- Default configuration for "Stack Damage" changed. (300% -> 350%)
+- Default configuration for "Stack Cooldown" changed. (20% -> 15%)
+```
+
+**1.4.1**
+
+```
+- Fixed incompatibility with ZetAspects and GoldenCoastPlus.
+```
+
+**1.4.0**
+
+```
+Titanic Knurl:
+- Added a choice between buffing or reworking this item.
+
+Squid Polyp:
+- Removed configuration "Attack to Damage", found that this could be a bit game breaking under certain situations.
+```
+
+**1.3.0**
+
+_Most of this update changed how the code is structured, so there isn't many changes. A few bugs/issues may have been fixed but I can't say for sure._
+
+```
+Bison Steak:
+- Added "Buff Duration" configuration for Bison Steak. Enables the Fresh Meat's health regen boost on kill for this item.
+- - "Level HP" configuration now works as a flat number instead of being a multiplier based on "Base HP".
+- Default configuration for "Level HP" changed due to the above (0.1 -> 2.5).
+
+Squid Polyp:
+- "Armor" configuration for Squid Poly is now how much armor each stack gives to the Squid Polyp.
+- Default configuration for "Armor" changed due to the above (50 -> 10).
+
+Infusion:
+- "Champion Stack" for Infusion default configuration is higher (6 -> 8).
+- Removed configuration "Normal Stat Gain" for Infusion. Felt completely unnecessary, item functions as if this was enabled.
+```
+
+**1.2.0**
+
+```
+Bison Steak:
+- Health boost from levels reduced (0.2 -> 0.1) as it scaled a bit too quickly.
+
+Infusion:
+- Added configuration "Gives To Owner". This controls if orbs from minion kills go to the owner instead.
+- Added configuration "Inherit From Owner". This controls if minions with infusions inherit their owner's collected samples.
+
+Squid Polyp:
+- Added balance changes for Squid Polyps.
+
+Topaz Brooch:
+- Added balance changes for Topaz Brooch.
+```
+
+**1.1.0**
+
+```
+Infusion:
+- Added changes for Infusion.
+```
+
+**1.0.0**
+
+```
+Public release.
+```
