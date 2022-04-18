@@ -1,3 +1,14 @@
+**1.10.0**
+
+```
+Hunter's Harpoon:
+- Added changes for Hunter's Harpoon.
+
+Squid Polyp:
+- Went back and made it use a new SkillState to apply the Tar debuff. (I feel this is be better for performance and compatability.)
+- Fixed a few random bugs from the previous update's changes.
+```
+
 **1.9.0**
 
 _I've made some big changes to how the mod handles the Squid Polyps, please bring any errors or compatibility issues to my attention._
