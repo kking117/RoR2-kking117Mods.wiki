@@ -1,3 +1,9 @@
+**1.10.1**
+
+```
+- Quick fix for the latest patch.
+```
+
 **1.10.0**
 
 ```
