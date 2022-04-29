@@ -1,3 +1,13 @@
+**1.10.2**
+
+```
+Infusion:
+- Added "Tracker" configuration, adds a cosmetic buff to help track samples.
+
+Ben's Raincoat:
+- Added changes for Ben's Raincoat.
+```
+
 **1.10.1**
 
 ```
