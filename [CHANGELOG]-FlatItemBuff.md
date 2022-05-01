@@ -1,3 +1,19 @@
+**1.10.3**
+
+```
+Infusion:
+- Updated the tracker icon to better match vanilla buff icons.
+
+Leeching Seed Rework:
+- Changed "Leech Stack Duration" configuration. (2.5 -> 0)
+
+Old War Stealthkit:
+- Updated description.
+
+Titanic Knurl Rework:
+- Now prefers enemies that are roughly within its kill range rather than the weakest.
+```
+
 **1.10.2**
 
 ```
