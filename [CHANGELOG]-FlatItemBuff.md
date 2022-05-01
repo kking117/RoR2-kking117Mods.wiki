@@ -185,7 +185,7 @@ _Most of this update changed how the code is structured, so there isn't many cha
 ```
 Bison Steak:
 - Added "Buff Duration" configuration for Bison Steak. Enables the Fresh Meat's health regen boost on kill for this item.
-- - "Level HP" configuration now works as a flat number instead of being a multiplier based on "Base HP".
+- "Level HP" configuration now works as a flat number instead of being a multiplier based on "Base HP".
 - Default configuration for "Level HP" changed due to the above (0.1 -> 2.5).
 
 Squid Polyp:
