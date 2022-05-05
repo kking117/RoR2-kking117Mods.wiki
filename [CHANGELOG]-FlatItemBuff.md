@@ -1,3 +1,10 @@
+**1.11.0**
+
+```
+Benthic Bloom:
+- Added a rework to Benthic Bloom.
+```
+
 **1.10.3**
 
 ```
