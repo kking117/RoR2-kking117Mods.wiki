@@ -2,7 +2,7 @@
 
 ```
 Benthic Bloom:
-- Added a rework to Benthic Bloom.
+- Added a rework for Benthic Bloom.
 ```
 
 **1.10.3**
