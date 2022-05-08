@@ -1,3 +1,10 @@
+**1.12.1**
+
+```
+Laser Scope:
+- Fixed description displaying the critical strike chance bonus being 100 times larger than what was configured.
+```
+
 **1.12.0**
 
 ```
