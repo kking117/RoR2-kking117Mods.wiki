@@ -2,7 +2,7 @@
 
 ```
 Laser Scope:
-- Fixed description displaying the critical strike chance bonus being 100 times larger than what was configured.
+- Fixed description showing the critical strike chance as 100 times larger than what it actually was.
 ```
 
 **1.12.0**
