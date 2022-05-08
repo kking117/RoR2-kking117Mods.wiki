@@ -1,3 +1,19 @@
+**1.12.0**
+
+```
+Lepton Daisy:
+- Added changes for Lepton Daisy.
+
+Laser Scope:
+- Added changes for Laser Scope.
+
+Hunter's Harpoon:
+- Slightly improved description text.
+
+Voidsent Flame:
+- Added changes for Voidsent Flame.
+```
+
 **1.11.0**
 
 ```
@@ -60,7 +76,7 @@ War Horn:
 - Added changes for War Horn.
 
 Infusion:
-- Updated the flavour description to be less confusing.
+- Updated the pickup test to be less confusing.
 
 Squid Polyp:
 - Now takes advantage of IL instead of checking and modifying Squid Polyps that spawn in.
