@@ -1,8 +1,26 @@
+**1.12.2**
+
+```
+Titanic Knurl Rework:
+- Improved pickup text.
+
+Defense Nucleus Rework:
+- Changed "Summon Count" default configuration. (4 -> 3)
+- Changed "Shield Base Duration" default configuration. (3s -> 3.5s)
+- Changed "Shield Stack Duration" default configuration. (0.75s -> 1s)
+
+Defense Nucleus Shared:
+- More checks in place to prevent summoning over the limit.
+
+Infusions:
+- Tracker updates more accurately.
+```
+
 **1.12.1**
 
 ```
 Laser Scope:
-- Fixed description showing the critical strike chance as 100 times larger than what it actually was.
+- Fixed description showing the critical strike chance being 100 times larger than what it actually was.
 ```
 
 **1.12.0**
