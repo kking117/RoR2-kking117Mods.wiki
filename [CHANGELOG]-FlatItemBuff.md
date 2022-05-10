@@ -1,3 +1,20 @@
+**1.12.3**
+
+_Benthic Bloom rework has been removed due to being made into a standalone item in hex3's [item mod](https://thunderstore.io/package/hex3/Hex3Mod/), special thanks to Conq for the original item concept._
+
+```
+Benthic Bloom Rework:
+- Removed, see update comment.
+
+Red Whip:
+- Added changes to Red Whip.
+
+Other:
+- Added "General" configuration category.
+- Added "Out of Combat Time" configuration, used as an internal reference for the mod.
+- Added "Out of Danger Time" configuration, used as an internal reference for the mod.
+```
+
 **1.12.2**
 
 ```
