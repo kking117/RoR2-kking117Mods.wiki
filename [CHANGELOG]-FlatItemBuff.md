@@ -1,3 +1,41 @@
+**1.12.4**
+
+_This update includes balance changes for the Defense Nucleus Buff. The intent is to be less spammy, reducing the difference between this and the Vanilla version._
+
+```
+Infusion:
+- No longer triggers a level up when gaining levels from samples.
+
+Lepton Daisy:
+- Changed "Base Healing" default configuration. (0.08 -> 0.1)
+- Changed "Stack Healing" default configuration. (0.08 -> 0.1)
+
+Squid Polyp:
+- Damage and Proc Coefficient updated to reflect Patch 1.2.4's values.
+
+Voidsent Flame:
+- Fixed for Patch 1.2.4.
+
+Defense Nucleus Shared:
+- Removed the attack speed cap for Defense Nucleus' stacking bonus.
+
+Defense Nucleus Buff:
+- Added "Cooldown" configuration, controls the cooldown for spawning constructs from kills.
+- Added "Base Damage" configuration, changes the base damage of summoned constructs.
+- Added "Stack Damage" configuration, changes the stack damage of summoned constructs.
+- Changed "Cooldown"  default configuration. (0.25 -> 1.5)
+- Changed "Base Health" default configuration. (0 -> 10)
+- Changed "Stack Health" default configuration. (5 -> 10)
+- Changed "Base Attack Speed" default configuration. (10 -> 6)
+- Changed "Stack Attack Speed" default configuration. (10 -> 0)
+
+Defense Nucleus Rework:
+- Added "Base Damage" configuration, changes the base damage of summoned constructs.
+- Added "Stack Damage" configuration, changes the stack damage of summoned constructs.
+- Changed "Base Attack Speed" default configuration. (10 -> 6)
+- Changed "Stack Attack Speed" default configuration. (10 -> 0)
+```
+
 **1.12.3**
 
 _Benthic Bloom rework has been removed due to being made into a standalone item in hex3's [item mod](https://thunderstore.io/package/hex3/Hex3Mod/), special thanks to Conq for the original item concept._
