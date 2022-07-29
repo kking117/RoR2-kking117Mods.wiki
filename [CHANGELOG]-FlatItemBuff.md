@@ -1,3 +1,24 @@
+**1.13.0**
+
+_Would appreciate feedback on the Wax Quail changes, including default configurations. Felt Lepton Daisy was bit too weak for how situational it is and also might look into Simulacrum specific changes._
+
+```
+Bison Steak:
+- Changed "Base HP" default configuration. (25.0 -> 20.0)
+- Changed "Level HP" default configuration. (2.5 -> 2.0)
+
+Leeching Seed:
+- Healing is recieved in a single instance instead of two.
+- Changed "Normal Heal" default configuration. (1.0 -> 0.5)
+
+Lepton Daisy:
+- Changed "Base Healing" default configuration. (0.1 -> 0.15)
+- Changed "Stack Healing" default configuration. (0.1 -> 0.15)
+
+Wax Quail:
+- Added changes to Wax Quail.
+```
+
 **1.12.4**
 
 _This update includes balance changes for the Defense Nucleus Buff. The intent is to be less spammy, reducing the difference between this and the Vanilla version._
