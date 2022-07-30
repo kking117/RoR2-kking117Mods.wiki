@@ -1,3 +1,10 @@
+**1.13.1**
+
+```
+Leeching Seed:
+- Fixed "Normal Heal" configuration not being used.
+```
+
 **1.13.0**
 
 _Would appreciate feedback on the Wax Quail changes, including default configurations. Felt Lepton Daisy was bit too weak for how situational it is and also might look into Simulacrum specific changes._
