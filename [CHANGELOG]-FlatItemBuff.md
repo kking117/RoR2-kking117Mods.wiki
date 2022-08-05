@@ -1,3 +1,16 @@
+**1.13.2**
+
+```
+Old War Stealthkit:
+- No longer activates if the user is still "Stealthed".
+- "danger" and "combat" cancels are no longer tied to the "Stealthed" buff.
+- Activation forces the user out of "danger" and "combat" for 1 second.
+- Added "Cancel Duration" configuration, controls how long the "danger" and "combat" cancel lasts for.
+- Added "Buff Duration" configuration, controls how long the "Stealthed" buff is given for.
+- Added "Base Cooldown" configuration, controls the base cooldown between activations.
+- Added "Stack Cooldown" configuration, controls the cooldown reduction from additional item stacks.
+```
+
 **1.13.1**
 
 ```
