@@ -1,3 +1,13 @@
+**1.13.3**
+
+```
+- Titanic Knurl Rework:
+- Added "Proc Coefficient" configuration, controls the proc coefficient of the Stone Fist.
+- Added "Attack Distance" configuration, controls the maximum targeting distance of the Stone Fist.
+- Added "Target Mode" configuration, controls which targeting mode the Stone Fist uses.
+- Changed the "weak" targeting to account for the armor stat.
+```
+
 **1.13.2**
 
 ```
@@ -28,7 +38,7 @@ Bison Steak:
 - Changed "Level HP" default configuration. (2.5 -> 2.0)
 
 Leeching Seed:
-- Healing is recieved in a single instance instead of two.
+- Healing is received in a single instance instead of two.
 - Changed "Normal Heal" default configuration. (1.0 -> 0.5)
 
 Lepton Daisy:
