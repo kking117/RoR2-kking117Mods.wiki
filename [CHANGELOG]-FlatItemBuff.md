@@ -1,3 +1,31 @@
+**1.13.4**
+
+```
+- Leeching Seed Rework:
+- Changed "DoT Heal" default configuration. (1.5 -> 1)
+- Changed "Leech Life Steal" default configuration. (0.05 -> 0.01)
+- Leech Debuff heals at minimum 20% of the attacker's level. (2 healing at level 10 for example)
+- Leech Debuff healing is now affected by Proc Coefficient, and is applied AFTER the minimum healing.
+
+- Lepton Daisy:
+- Changed "Base Healing" default configuration. (0.15 -> 0.1)
+- Changed "Stack Healing" default configuration. (0.15 -> 0.1)
+- Caps at 200% of the target's maximum health instead of 100%.
+- Added "Capped Healing" configuration, controls the hyperbolic stacking cap of the healing.
+
+- Wax Quail:
+- Changed "Base Horizontal Boost" default configuration. (15 -> 12)
+- Changed "Stack Horizontal Boost" default configuration. (5 -> 6)
+- Changed "Base Air Speed Bonus" default configuration. (0.14 -> 0.12)
+- Changed "Base Vertical Boost" default configuration. (0.3 -> 0.2)
+- All effects given now have a limit, stacking is Hyperbolic as a result.
+- Added "Capped Horizontal Boost", "Capped Vertical Boost" and "Capped Air Speed Bonus" configurations, they control the stacking limits.
+- Aerial speed bonus is no longer multiplied by the sprinting speed multiplier while not sprinting. (Yeah don't ask.)
+
+- Defense Nucleus Buff:
+- Changed "Cooldown" default configuration. (1.5 - > 1)
+```
+
 **1.13.3**
 
 ```
